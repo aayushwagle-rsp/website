@@ -1,0 +1,10 @@
+{
+  "name": "aayushwagle",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "aayushwagle.com.np", "custom_domain": true },
+    { "pattern": "www.aayushwagle.com.np", "custom_domain": true }
+  ]
+}
