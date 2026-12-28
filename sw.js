@@ -1,5 +1,5 @@
 /* Keeps the site and ward map usable offline. Change the version after every edit so visitors get the update. */
-var V='tokha-11', CORE=['./','index.html','aayush.html','tokha.html','style.css','tokha.js','tokha-data.js','map-data.js','manifest.webmanifest','site.js','images/rsp-logo.webp','images/rsp-plate.webp','images/rsp-bell.webp','images/rsp-clap.webp','images/icon-192.png','images/sp10.webp',
+var V='tokha-12', CORE=['./','index.html','aayush.html','tokha.html','style.css','tokha.js','tokha-data.js','map-data.js','manifest.webmanifest','site.js','images/rsp-logo.webp','images/rsp-plate.webp','images/rsp-bell.webp','images/rsp-clap.webp','images/icon-192.png','images/sp10.webp',
  'fonts/anek-latin-400.woff2','fonts/anek-latin-600.woff2','fonts/anek-latin-800-wide.woff2','fonts/anek-devanagari-400.woff2','fonts/anek-devanagari-600.woff2','fonts/anek-devanagari-800-wide.woff2'];
 /* Cloudflare redirects page.html to page; browsers refuse a saved redirected copy, so hand back a plain one */
 function clean(r){return r&&r.redirected?r.blob().then(function(b){return new Response(b,{status:r.status,headers:r.headers})}):r}
